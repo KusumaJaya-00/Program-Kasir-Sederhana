@@ -1,2 +1,2 @@
-![unfilled-program](Program-Kasir-Sederhana-Unfilled.png)
-![filled-program](Program-Kasir-Sederhana-Filled.png)
+![unfilled-program](images/Program-Kasir-Sederhana-Unfilled.png)
+![filled-program](images/Program-Kasir-Sederhana-Filled.png)
